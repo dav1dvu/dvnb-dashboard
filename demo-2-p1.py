@@ -28,14 +28,10 @@ PARAMS = {"offset": 0, "limit": 0}
 @st.cache_data(ttl=3600)
 def fetch_table(table_name):
     try:
-        r = requests.get(BASE_URL + table_name, headers=HEADERS, params=PARAMS, timeout=30)
-        if r.status_code == 200:
-            data = r.json()
-            if data.get("success"):
-                return pd.DataFrame(data.get("result", []))
-        return pd.DataFrame()
+        # Đọc trực tiếp từ file csv nằm chung thư mục
+        return pd.read_csv(f"{table_name}.csv")
     except Exception as e:
-        st.error(f"Lỗi khi lấy bảng {table_name}: {str(e)}")
+        st.error(f"Lỗi khi đọc bảng {table_name}: {str(e)}")
         return pd.DataFrame()
 
 # ====================== LOAD DATA ======================
