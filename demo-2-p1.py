@@ -20,7 +20,7 @@ st.title("🏭 Production Intelligence Dashboard")
 
 # ====================== CONFIG ======================
 BASE_URL = "https://dvnb.zilcode.vn/rest/daiviet_site/dbo/data/"
-TOKEN = "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiMyIsIm5iZiI6MTc3OTg5MDUyOSwiZXhwIjoxNzc5OTc2OTI5fQ.RMfIcMTLkC-J4ENgX68CnpTCSA1K9VO8GbxmPCsDD-4"
+TOKEN = "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiMyIsIm5iZiI6MTc3OTkzOTYyMywiZXhwIjoxNzgwMDI2MDIzfQ.59ph9YvPXfNhsrC5gA-xen1AnTsiZKlWcfgSuGjlksk"
 
 HEADERS = {"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"}
 PARAMS = {"offset": 0, "limit": 0}
