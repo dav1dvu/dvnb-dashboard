@@ -1,0 +1,131 @@
+ctphedunid,nkdunid,somay,klphe,nguyennhan
+1,42,1,100.0,
+2,47,1,5.0,jhgfuffu
+3,54,1,20.0,
+4,50,1,7.0,
+5,57,1,1.0,
+6,57,14,5.0,
+7,53,3,7.0,
+8,18,1,200.0,"Máy hỏng đột xuất, gây tắc nghẽn"
+9,18,1,200.0,"Máy hỏng đột xuất, gây tắc nghẽn"
+10,18,1,200.0,"Máy hỏng đột xuất, gây tắc nghẽn"
+11,18,2,3000.0,"Mất điện không có kế hoạch, "
+12,18,2,3000.0,"Mất điện không có kế hoạch, "
+13,56,1,9.0,máy hỏng 
+14,37,2,5.0,
+15,56,1,7.0,máy chưa hỏng 
+16,64,1,5.0,
+17,64,1,7.0,
+18,64,2,9.0,
+19,64,1,7.0,
+20,108,12,5.0,đùn sai form
+21,109,1,10.0,đùn sai khuôn
+22,110,3,5.0,đùn lỗi form
+23,133,10,140.0,Rách mặt nước vào sâu chân
+24,133,20,143.0,sâu chân xước mặt
+25,133,7,79.0,nhăn móp cạnh
+26,133,19,141.0,mắc sạn đứt chân
+28,134,21,140.0,LÊN NHIỆT KÉO CHUYỀN
+29,134,10,200.0,ĐỨT CHÂN
+30,134,7,200.0,"ĐỨT CHÂN , RÁCH MẶT SÂU CHÂN"
+31,134,12,82.0,TRẮNG MẶT
+32,134,19,162.0,"TRẮNG MẶT, XƯỚC MẶT, SÂU CHÂN"
+33,134,6,175.0,"XƯỚC MẶT, MÓP CẠNH"
+34,135,7,461.0,TRUƯỢT BÀN KÉO ĐỨT CHUYỀN
+35,135,8,106.0,"MẮC SẠN ĐỨT CHÂN NHĂN CẠNH TRẮNG MẶT
+"
+36,135,9,390.0,"KẸT GIOONG CAO XU HẾT LIỆU ĐỨT CHUYỀN
+"
+37,135,12,62.0,"XƯỚC MẶT, HỤT KÍCH THƯỚC"
+38,135,18,111.0,MẮC SẠN ĐỨT CHÂN
+39,135,20,165.0,TẮC CKO TV ĐỨT CHÂN VS CKO KÉO LẠI MÁY
+40,135,21,111.0,XƯƠC MẶT
+41,135,4,193.0,"RÁCH MẶT ĐỨT CHUYỀN
+"
+42,135,2,149.0,"RÁCH MẶT MẮC SẠN ĐỨT CHÂN
+"
+43,135,1,167.0,"MÁC SẠN ĐỨT CHÂN
+"
+44,135,3,165.0,RÁCH MẶT ĐỨT CHUYỀN
+45,135,10,48.0,RÁCH MẶT NƯỚC VÀO SÂU CHÂN
+46,135,9,70.0,THAY MÀU LUX=>AT SP LOANG ĐEN 2 MẶT 
+47,136,19,200.0,THAY MÀU C1=>C2. XƯỚC KHUÔN NÓNG
+48,136,7,,THAY MÀU C7=>A15
+49,136,10,,THAY MÀU C7=>C2
+50,136,11,,THAY MÀU A15=>LUX
+52,136,14,,THAY MÀU C3=>A15
+53,136,20,,THAY MÀU S6=>C2
+54,136,3,,ĐỨT CHUYỀN 
+56,136,4,,ĐỨT CHÂN
+57,136,9,," NHẬN CA ĐỨT CHÂN
+"
+59,137,9,,"ĐỨT CHÂN XƯỚC MẶT
+"
+60,137,8,,"TRẮNG MẶT
+"
+61,137,7,,"NHẬN CA ĐANG KÉO LẠI CHUYỀN
+"
+62,137,6,,"HẪNG LIỆU ĐỨT CHUYỀN KÉO LẠI
+"
+63,137,4,,"ĐỨT CHUYỀN KÉO LẠI
+"
+64,137,13,,VS THAY MÀU AT=>C1
+65,137,14,,"NHẬN CA ĐANG KÉO CHUYỀN
+"
+66,137,16,,RÁCH MẶT ĐỨT CHUYỀN
+67,137,18,,"MẮC SẠN ĐỨT CHÂN
+"
+68,137,20,,NHẬN CA ĐANG KÉO CHUYỀN
+69,141,1,178.0,MẮC SẠN ĐỨT CHÂN
+70,141,2,235.0,MẤT NHIỆT ĐỨT CHUYỀN
+72,141,9,211.0,TẮC NƯỚC BÀN LẠNH TRẮNG MẶT
+73,141,10,225.0,RÁCH MẶT ĐỨT CHUYỀN
+74,141,11,48.0,"LỖI BÀN GẮP
+"
+75,141,13,52.0,VS THAY MÀU C1=>A15
+76,141,12,,CHAY ĐỦ KHSX THẢ NẾN DỪNG MÁY THAY KHUÔN
+77,144,1,257.0,"Rách,đứt chân"
+78,144,8,236.0,"Rách,trắng mặt,nước vào sâu chân"
+79,144,10,123.0,Trước tiến lùi bàn chờ sử lý kéo lại chuyền
+82,144,6,255.0,Rách mặt nước vào sâu chân
+84,144,12,137.0,Bật nhiệt chạy lại
+85,144,20,128.0,"Nhăn cạnh,trắng mặt"
+86,144,9,107.0,Đứt chân trắng mặt
+87,144,4,232.0,Dòng không ổn định đứt chuyền kéo lại
+88,145,1,500.0,ĐỨT CHÂN
+89,145,5,280.0,LÊN NHIỆT KÉO MÁY
+90,145,17,200.0,"THAY MÀU S6=>AT. SP CÓ VỆT VÀNG THÁO KHUÔN VỆ SINH CHẠY LẠI
+"
+92,145,3,258.0,THAY MÀU C2=>C1
+93,145,11,200.0,ĐỨT CHÂN
+94,145,4,200.0,"SÂU CHÂN, MÓP CẠNH
+"
+95,145,10,210.0,"ĐỨT CHUYỀN XƯỚC MẶT
+"
+96,145,19,200.0,"ĐỨT CHUYỀN MÓP CẠNH
+"
+97,148,1,,ĐỦ KHSX THẢ NẾN DỪNG MÁY THÁO KHUÔN VS
+98,148,5,188.0,"LẮP KHUÔN RA NHIỆT KÉO CHUYỀN XƯỚC KHUÔN NÓNG, LỖI BIẾN TẦN BAN GẮP ĐÃ SỬ LÝ"
+99,148,11,107.0,NHĂN MÓP CẠNH 
+100,148,19,71.0,"VS THAY MÀU C2=>LUX
+"
+101,148,18,95.0,LỖI ĐỘNG CƠ TV ĐỨT CHUYỀN KÉO LẠI
+102,148,20,223.0,NHĂN MÓP CẠNH
+103,148,4,126.0,KĨ THUẬT THỬ LIỆU C1 ĐỨT CHUYỀN KÉO LẠI
+104,148,21,121.0,LỖI ĐC NẠP LIỆU ĐỨT CHUYỀN KÉO LẠI
+107,152,6,,bật nhiệt kéo chuyền
+108,152,5,,bật nhiệt kéo chuyền
+109,152,3,,mắc sạn đứt chân nhiều lần
+110,152,10,,mắc sạn đứt chân nhiều lần tháo răng vs kéo lại chuyền
+111,152,14,,mắc sạn đứt chân nhiều lần
+112,152,16,,"mắc sạn đứt chân nhiều lần, tháo răng vs kéo lại chuyền"
+113,152,18,,lỗi động cơ cấp liệu hết liệu đứt chuyền kéo lại
+114,152,1,,"BẬT NHIỆT CHẠY LẠI LIỆU LẮM TẠP CHẤT ĐỨT CHÂN
+"
+115,152,4,221.0,ĐỨT CHUYỀN KÉO LẠI
+116,152,8,245.0,"TRẮNG MẶT ĐỨT CHÂN
+"
+117,174,15,,Cấp liệu kẹt sắt chờ sử lý khuôn bám cháy tháo vệ sinh
+118,174,20,,Bật nhiệt chạy lại
+119,174,19,,Bật nhiệt chạy lại
+120,174,8,,TẮC CK TRỤC VÍT DỪNG MÁY VỆ SINH CHẠY LẠI

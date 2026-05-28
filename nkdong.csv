@@ -1,0 +1,21 @@
+nkdongid,ngay,ca,ghichu,roleid,status,userid,stepid,creator,totruong,todong
+39,2026-04-09T00:00:00,1,,29,CHECKED,1579,73,tpdong,Ngọc Anh ,1
+41,2026-04-15T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
+42,2026-04-20T00:00:00,1,,29,CHECKED,1575,73,admin,Tiến,1
+43,2026-04-29T00:00:00,1,,29,CHECKED,1575,73,admin,Long,1
+44,2026-05-03T00:00:00,2,Test đóng gói,29,FINISH,3,73,admin,Admin Long,2
+45,2026-05-03T00:00:00,1,test đóng gói 2,29,FINISH,3,73,admin,Admin Long,3
+47,2026-05-05T00:00:00,1,,29,CHECKED,1579,73,tpdong, Trưởng/phó đóng gói Vinh,1
+49,2026-05-06T00:00:00,1,,29,CHECKED,1579,73,tpdong,Ngọc Anh,1
+51,2026-05-06T00:00:00,1,,29,CHECKED,1579,73,tpdong,Ngọc Anh ,1
+52,2026-05-06T00:00:00,1,,28,DRAFT,3,71,admin,Admin Long test ID,2
+53,2026-05-06T00:00:00,1,,29,CHECKED,3,73,admin,Admin Long test ID,2
+54,2026-05-06T00:00:00,2,,28,DRAFT,3,71,admin,Admin Long test ID,1
+55,2026-05-06T00:00:00,1,,29,CHECKED,1579,73,tpdong,Ngọc Anh ,1
+56,2026-05-07T00:00:00,1,,29,CHECKED,1579,73,tpdong,Trưởng/phó đóng gói Vinh,1
+57,2026-05-07T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
+58,2026-05-08T00:00:00,1,,29,CHECKED,1579,73,tpdong,Trưởng/phó đóng gói NGỌC ANH,1
+59,2026-05-09T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
+61,2026-05-11T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
+62,2026-05-12T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
+63,2026-05-13T00:00:00,1,,29,CHECKED,1579,73,tpdong,Vinh,1
